@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="VidaDiabetes — Informação científica, apoio prático e orientação para quem convive com diabetes."/>
+  <meta property="og:title"       content="VidaDiabetes — Cuide-se com Ciência"/>
+  <meta property="og:description" content="Informação, apoio e orientação para quem convive com diabetes."/>
+  <meta property="og:image"       content="img/og-image.svg"/>
+  <title>VidaDiabetes — Cuide-se com Ciência</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- ── CANVAS 3D (Three.js renderiza aqui) ── -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- ── OVERLAY escuro para legibilidade ── -->
+<div class="overlay"></div>
+
+<!-- ══════════════════════════════════════════
+     CONTEÚDO DA PÁGINA
+     ══════════════════════════════════════════ -->
+<div class="page">
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Vida<em>Diabetes</em> - com <em>Ariel</em></div>
+    <nav>
+      <a href="#beneficios"><i class="fa-solid fa-heart-pulse"></i> Benefícios</a>
+      <a href="#dicas"><i class="fa-solid fa-lightbulb"></i> Dicas</a>
+      <a href="#depoimentos"><i class="fa-solid fa-comments"></i> Depoimentos</a>
+      <a href="#contato"><i class="fa-solid fa-envelope"></i> Contato</a>
+    </nav>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-tag"><i class="fa-solid fa-stethoscope"></i> Saúde &amp; Qualidade de Vida</div>
+      <h1>
+        Viva bem com<br>
+        <span class="hl">Diabetes</span><br>
+        todo dia.
+      </h1>
+      <p>
+        Informação científica, apoio prático e orientação para quem convive
+        com diabetes tipo 1 e tipo 2. Cuide da sua saúde com conhecimento real.
+      </p>
+      <div class="hero-btns">
+        <a href="#contato" class="btn-main">Começar agora <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#beneficios" class="btn-ghost">Saiba mais</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS ── -->
+  <div class="stats-bar">
+    <div class="stat reveal">
+      <span class="stat-num" data-target="16">0</span>
+      <span class="stat-suffix">M+</span>
+      <span class="stat-label">Diabéticos no Brasil</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-num" data-target="90">0</span>
+      <span class="stat-suffix">%</span>
+      <span class="stat-label">Tipo 2 prevenível</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-num" data-target="3">0</span>
+      <span class="stat-suffix">×</span>
+      <span class="stat-label">Risco cardiovascular</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-num" data-target="100">0</span>
+      <span class="stat-suffix">%</span>
+      <span class="stat-label">Vida plena é possível</span>
+    </div>
+  </div>
+
+  <!-- ── BENEFÍCIOS ── -->
+  <section class="section" id="beneficios">
+    <div class="section-header reveal">
+      <span class="eyebrow">Pilares do tratamento</span>
+      <h2>Por que cuidar da <em>diabetes</em><br>é essencial?</h2>
+      <p>Com o controle adequado é possível ter uma vida plena. Conheça os 4 pilares fundamentais.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="card-icon"><i class="fa-solid fa-apple-whole"></i></div>
+        <h3>Alimentação Saudável</h3>
+        <p>Uma dieta equilibrada ajuda a controlar a glicemia e prevenir complicações no dia a dia.</p>
+      </div>
+      <div class="card reveal" style="transition-delay: .1s">
+        <div class="card-icon"><i class="fa-solid fa-person-running"></i></div>
+        <h3>Exercícios Físicos</h3>
+        <p>A atividade física regular melhora a sensibilidade à insulina e reduz o açúcar no sangue.</p>
+      </div>
+      <div class="card reveal" style="transition-delay: .2s">
+        <div class="card-icon"><i class="fa-solid fa-pills"></i></div>
+        <h3>Medicação Correta</h3>
+        <p>Seguir o tratamento médico prescrito é fundamental para manter os níveis de glicose estáveis.</p>
+      </div>
+      <div class="card reveal" style="transition-delay: .3s">
+        <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <h3>Monitoramento</h3>
+        <p>Medir a glicemia regularmente permite identificar variações e agir com rapidez.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DICAS ── -->
+  <section class="section section-alt" id="dicas">
+    <div class="section-header reveal">
+      <span class="eyebrow">Hábitos diários</span>
+      <h2>Dicas para o <em>dia a dia</em></h2>
+      <p>Pequenas mudanças de hábito fazem uma enorme diferença no controle da diabetes.</p>
+    </div>
+    <div class="dicas-grid">
+      <div class="dica reveal from-left">
+        <div class="dica-num"><i class="fa-solid fa-droplet"></i></div>
+        <div><h4>Beba bastante água</h4><p>A hidratação adequada ajuda os rins a eliminar o excesso de glicose pela urina.</p></div>
+      </div>
+      <div class="dica reveal from-right">
+        <div class="dica-num"><i class="fa-solid fa-ban"></i></div>
+        <div><h4>Evite açúcar refinado</h4><p>Substitua por adoçantes naturais como estévia ou frutas com baixo índice glicêmico.</p></div>
+      </div>
+      <div class="dica reveal from-left" style="transition-delay: .1s">
+        <div class="dica-num"><i class="fa-solid fa-moon"></i></div>
+        <div><h4>Durma bem</h4><p>O sono de qualidade regula hormônios que influenciam diretamente a glicemia.</p></div>
+      </div>
+      <div class="dica reveal from-right" style="transition-delay: .1s">
+        <div class="dica-num"><i class="fa-solid fa-brain"></i></div>
+        <div><h4>Controle o estresse</h4><p>O estresse eleva o cortisol, que pode aumentar os níveis de açúcar no sangue.</p></div>
+      </div>
+      <div class="dica reveal from-left" style="transition-delay: .2s">
+        <div class="dica-num"><i class="fa-solid fa-user-doctor"></i></div>
+        <div><h4>Consulte seu médico</h4><p>Mantenha consultas regulares com endocrinologista para ajustar o tratamento.</p></div>
+      </div>
+      <div class="dica reveal from-right" style="transition-delay: .2s">
+        <div class="dica-num"><i class="fa-solid fa-shoe-prints"></i></div>
+        <div><h4>Cuide dos pés</h4><p>Inspecione os pés diariamente para evitar feridas que possam complicar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DEPOIMENTOS ── -->
+  <section class="section" id="depoimentos">
+    <div class="section-header reveal">
+      <span class="eyebrow">Histórias reais</span>
+      <h2>O que dizem nossos <em>pacientes</em></h2>
+      <p>Histórias de pessoas que transformaram sua relação com a diabetes.</p>
+    </div>
+    <div class="depo-grid">
+      <div class="depo reveal">
+        <p>"Depois que comecei a seguir as orientações, minha hemoglobina glicada caiu de 9% para 6,5% em apenas 3 meses!"</p>
+        <div class="depo-autor">
+          <div class="avatar">M</div>
+          <div class="autor-info">
+            <strong>Maria Silva</strong>
+            <span>Diabetes tipo 2 há 8 anos</span>
+          </div>
+        </div>
+      </div>
+      <div class="depo reveal" style="transition-delay: .15s">
+        <p>"As dicas de alimentação mudaram minha vida. Hoje me sinto muito mais disposto e com energia para trabalhar."</p>
+        <div class="depo-autor">
+          <div class="avatar">J</div>
+          <div class="autor-info">
+            <strong>João Ferreira</strong>
+            <span>Diabetes tipo 1 há 15 anos</span>
+          </div>
+        </div>
+      </div>
+      <div class="depo reveal" style="transition-delay: .3s">
+        <p>"Aprendi a monitorar minha glicemia corretamente e agora consigo identificar rapidamente quando algo está errado."</p>
+        <div class="depo-autor">
+          <div class="avatar">A</div>
+          <div class="autor-info">
+            <strong>Ana Costa</strong>
+            <span>Pré-diabética em controle</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section class="cta-section" id="contato">
+    <div class="reveal">
+      <h2>Comece sua jornada <em>hoje!</em> <i class="fa-solid fa-heart" style="color:var(--green)"></i></h2>
+      <p>Receba dicas exclusivas, receitas saudáveis e orientações no seu e-mail, gratuitamente.</p>
+      <div class="form-row">
+        <input type="email" placeholder="Digite seu melhor e-mail..."/>
+        <button class="btn-cta">Quero receber grátis!</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 <span>VidaDiabetes</span> — Desenvolvido por Ariel (que não cuida muito bem da saúde) com <i class="fa-solid fa-heart" style="color:var(--green)"></i> para quem cuida da saúde</p>
+    <p>Este site tem caráter informativo. Consulte sempre um médico.</p>
+  </footer>
+
+</div><!-- /page -->
+
+<!-- ══════════════════════════════════════════
+     SCRIPTS  (carregados no final do body)
+     ══════════════════════════════════════════ -->
+
+<!-- Three.js via CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<!-- Fundo 3D -->
+<script src="js/background3d.js"></script>
+
+<!-- Animações e interações -->
+<script src="js/animations.js"></script>
+
+</body>
+</html>
