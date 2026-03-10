@@ -1,5 +1,9 @@
 # 🩺 VidaDiabetes — com Ariel - Landing Page
 
+<h1>
+    <img src="./apresentacao.gif?raw=true">
+</h1>
+
 ## 📁 Estrutura do Projeto
 
 ```
